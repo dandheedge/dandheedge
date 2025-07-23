@@ -10,19 +10,13 @@
 
 -----------------------------------------------------------
 
-Versatile Front-end developer with 5+ years experience designing, developing and managing professional websites and internal portals. Though focusing on VueJS and Laravel as a main stack, I'm able to pick up new skills quickly. I also have strong experience with modern web technologies and JavaScript best practice, expert in combining the art of UI/UX design with the art of programming. Available for freelance programming gigs and skills-based volunteering.
+Developer who finds joy in building beautiful, responsive web experiences with tools like Vue.js and React. My focus is on writing clean code and creating impactful solutions that improve performance and streamline operations. When I'm not coding, I'm probably running or watching movies.
 
-
-## I'm a Front-end Developer
-
-- I’m currently working on different types of projects
-- I’m currently learning: Typescript, HTML Canvas, GraphQL
-- I’m looking to collaborate on an open sourse projects
-- Be kind wherever possible.
 -------------------------------------------------------------
 
 ## Languages & Frameworks
 ## ⚡ Technologies
+
 ![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript)
 ![Nodejs](https://img.shields.io/badge/-Nodejs-black?style=flat-square&logo=Node.js)
 ![VueJs](https://img.shields.io/badge/-Vue.js-4fc08d?style=flat&logo=vuedotjs&logoColor=white)
@@ -31,6 +25,8 @@ Versatile Front-end developer with 5+ years experience designing, developing and
 ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3)
 ![Bootstrap](https://img.shields.io/badge/-Bootstrap-563D7C?style=flat-square&logo=bootstrap)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-007ACC?style=flat-square&logo=typescript)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=green)
+![Nest](https://img.shields.io/badge/-NestJs-ea2845?style=flat-square&logo=nestjs&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql)
 ![Apollo GraphQL](https://img.shields.io/badge/-Apollo%20GraphQL-311C87?style=flat-square&logo=apollo-graphql)
 ![MySQL](https://img.shields.io/badge/-MySQL-black?style=flat-square&logo=mysql)
