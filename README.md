@@ -1,5 +1,3 @@
-<h1 align="center"> Hi, my name is Dandhi</h1>
-
 <h3>Me Around the web</h3
 <p align="center"> 
 <a href="https://www.linkedin.com/in/damarrama/">Linkedin</a> 
@@ -10,7 +8,7 @@
 
 -----------------------------------------------------------
 
-Developer who finds joy in building beautiful, responsive web experiences with tools like Vue.js and React. My focus is on writing clean code and creating impactful solutions that improve performance and streamline operations. When I'm not coding, I'm probably running or watching movies.
+"Dandhee Damarrama" is a "real person" traversing the web of labor-capital exchange opportunities with a focus on web development roles. Skilled in software development, squashing bugs, sharing knowledge, having too many ideas, technical support, customer success, making friends, training for next marathon, etc.
 
 -------------------------------------------------------------
 
